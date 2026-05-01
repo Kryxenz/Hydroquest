@@ -1,3 +1,9 @@
+// Hydroquest - hydration habit tracking application
+// Author: Mohammad Rahim (Student ID 21030244)
+// All Dart code in this file authored by the researcher.
+// Third-party packages used: flutter_local_notifications,
+// shared_preferences, table_calendar (see pubspec.yaml).
+
 import 'package:flutter/material.dart';
 import 'package:table_calendar/table_calendar.dart';
 import 'package:shared_preferences/shared_preferences.dart';
